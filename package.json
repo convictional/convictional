@@ -44,7 +44,7 @@
     "@tanstack/eslint-plugin-router": "^1.163.0",
     "@tanstack/react-query-devtools": "^5.108.7",
     "@tanstack/react-router-devtools": "^1.167.5",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@types/alpinejs": "^3.17.0",
     "@types/alpinejs__focus": "^3.13.4",
