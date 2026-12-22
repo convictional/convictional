@@ -69,7 +69,7 @@
     "htmx-ext-loading-states": "^2.0.2",
     "htmx-ext-sse": "^2.2.4",
     "htmx.org": "^2.0.11",
-    "jsdom": "^30.1.1",
+    "jsdom": "^31.3.0",
     "marked": "^18.4.2",
     "prettier": "^3.10.3",
     "prosemirror-commands": "^1.7.2",
