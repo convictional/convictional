@@ -100,7 +100,7 @@
     "@dnd-kit/utilities": "^3.2.2",
     "@floating-ui/dom": "^1.8.0",
     "@floating-ui/react": "^0.27.20",
-    "@github/hotkey": "^4.0.1",
+    "@github/hotkey": "^5.0.0",
     "@handlewithcare/react-prosemirror": "^3.4.1",
     "@sentry/browser": "^11.27.0",
     "@tanstack/react-query": "^5.103.2",
